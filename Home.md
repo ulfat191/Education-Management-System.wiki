@@ -21,13 +21,13 @@ including registering students, faculties, introducing classes and other mainten
 
 **Benefits -**
 
- Faster and reliable.
- Easy management.
- Time saving.
- Paperless work.
- Requires less man-power and human working hours.
- Platform independent.
- Interactive GUI.
+Faster and reliable.
+Easy management.
+Time saving.
+Paperless work.
+Requires less man-power and human working hours.
+Platform independent.
+Interactive GUI.
 
 **Objectives and Goals -**
 
@@ -51,7 +51,7 @@ the system, the students can view their courses and grades, add or remove course
 semester, and the teachers can view their students, add or remove courses and assign grades to
 students.
 
-**_User Classes and Characteristics_**
+**User Classes and Characteristics**
 
 The primary user class in this system are the administration and the administrative staff as they
 have full control over the directories of the system. The secondary users are the teachers and
@@ -144,7 +144,7 @@ Confirmation:
 Verify that students can drop their courses from their dashboard
 Verify that students are removed from the course after drop.
 
-7) Assigning grades by faculties
+**7) Assigning grades by faculties**
 
 User Story: As a faculty, I want to assign grades for the course through the system.
 
@@ -152,7 +152,7 @@ Confirmation:
 Verify that faculties can assign grades to individual students in the course.
 Verify that grades are correctly assigned to students.
 
-8) Add students and faculties by admin
+**8) Add students and faculties by admin**
 
 User Story: As an admin, I want to add students and faculties to the system so that they can
 register their own accounts.
@@ -160,25 +160,36 @@ register their own accounts.
 Confirmation:
 Verify admins can add students and faculties to the system.
 Verify that added students and faculties can register and create their accounts.
-9) Assign courses by admin
+
+**9) Assign courses by admin**
 
 User Story: As an admin, I want to assign courses to the system so that students and faculties can
 select them.
+
 Confirmation:
 Verify admins can add courses to the system.
 Verify that students and faculties can select assigned courses from a list.
-Nonfunctional Requirements
-1) Security:
+
+**Nonfunctional Requirements**
+
+**1) Security:**
+
 There should be proper security so that unauthorized users cannot access data of other users. In
 this project, privacy of data of students and faculties is very important so security will be
 provided by login authentication. No one can change the password without logging into the
 account.
-2) Performance:
+
+**2) Performance:**
+
 The system database must be updated in real time. It should be always available and can give
 access to many users at the same time.
-3) Usability:
+
+**3) Usability:**
+
 The system should be easy to use and accessible for both students and faculties. The dashboard
 should be clear and precise so that users can easily find the features they are looking for.
-4) Quality:
+
+**4) Quality:**
+
 The system should be able to give fast and efficient service to all its users. Reliability, flexibility
 and availability will be the key focus

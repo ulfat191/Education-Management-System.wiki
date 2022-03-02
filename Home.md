@@ -22,11 +22,17 @@ including registering students, faculties, introducing classes and other mainten
 **Benefits -**
 
 Faster and reliable.
+
 Easy management.
+
 Time saving.
+
 Paperless work.
+
 Requires less man-power and human working hours.
+
 Platform independent.
+
 Interactive GUI.
 
 **Objectives and Goals -**

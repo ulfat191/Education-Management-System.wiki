@@ -8,6 +8,7 @@ Decisions
 =========
 * What type of project to do and related brainstorming about its functions. 
 * How to communicate and which platforms to use for communication. 
+* Discussion about coding standards and documentation tool.
 * Discussion about SRS document. 
  
 Actions
@@ -26,6 +27,8 @@ Action                  Allocated team member(s)     deadline
  Create Discord server                UFT                 01/03/2022
  Create Trello board                  UFT                 01/03/2022
  Create Github repository             UFT                 02/03/2022
+ Look for documentation tools         SNS                 02/03/2022
+ Fix coding standards                 SNS                 02/03/2022
  Write SRS document                   UFT, SRJ, SNS       02/03/2022
  Compile SRS and push to Git wiki     SRJ                 03/03/2022
 

@@ -8,7 +8,11 @@ npm install -g jsdoc
 
 # Using JSDoc:
 
-Watch the YouTube video below to get an idea about how to generate documentation using JSDoc.
+Here is a video demo of how to use JSDoc:
+
+Link:[Basics of JSDoc](https://drive.google.com/file/d/1gJ0s6Fgi6pXc3Dicmx8bjrNXv15za9bn/view?usp=sharing)
+
+Watch the YouTube video below to get more idea about how to generate documentation using JSDoc.
 
 Link:[Using JSDoc](https://www.youtube.com/watch?v=YK-GurROGIg)
 

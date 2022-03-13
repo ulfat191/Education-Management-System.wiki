@@ -1,5 +1,4 @@
-Coding Standards:
-=================
+
 # Naming Conventions:
 All names should be descriptive of their purpose but try to keep them short and precise.
 

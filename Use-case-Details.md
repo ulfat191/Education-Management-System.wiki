@@ -1,3 +1,120 @@
+
+**Title**: Assign courses 
+
+**Actor**: Admin
+
+**Scenario:** 
+
+* Admin can assign specific courses to particular faculties for a particular semester.
+
+**Exception:**
+* Handling frequent data requests can slow down the server. 
+* Faculty may not be working for that semester 
+* Wrong courses can be assigned to faculty
+
+**Precondition:**
+* Faculty belongs to the same department of the course
+* Database connection is present
+* Faculty is available to take the course
+* Faculty must be registered and active
+
+**Post condition:**
+
+* Successful: Course assigned to faculty 
+* Unsuccessful: Show an error message and ask to try again. 
+* Exception: Stay on the same page if possible
+
+**Title**: Activate students/faculties
+
+**Actor**: Admin
+
+**Scenario**:
+
+* Admin activates the account for student and faculty
+* Students and faculties can then log in and perform their tasks
+
+**Exception**:
+
+* Required information not found.
+* No database connection
+
+**Precondition**:
+
+* Users have devices that support internet service. 
+* Users have internet connection. 
+* Users are familiar with web browsing and can interact with website. 
+* Faculties and students must be registered on the system.
+
+**Post condition**:
+
+* Successful: Student and faculty accounts activated
+* Unsuccessful: Show an error message and ask to try again. 
+* Exception: Stay on the same page if possible
+
+
+**Title**: Register
+
+**Actor**: Faculty, Student
+
+**Scenario:**
+
+* Users input all their information and password and click on register button
+* System validates and stores all the information
+* System renders to log in page.
+
+
+**Exception:**
+
+* No database connection
+* Users input wrong information. 
+* URL of page not found
+
+
+**Precondition:**
+
+* URL of login page from web browser
+* Users have devices that support internet service. 
+* Users have internet connection. 
+* Users are familiar with web browsing and can interact with website.
+* Users have valid identification
+
+
+**Post condition:**
+* Successful: Registered into the system
+* Unsuccessful: Show an error message and ask to try again. 
+* Exception: Stay on the same page if possible
+
+
+**Title**: Log in
+
+**Actor**: Admin, Faculty, Student
+
+**Scenario:**
+
+* Input user ID and password
+* User authentication
+
+**Exception:**
+
+* Required page not found
+* No database connection
+
+**Precondition:**
+
+* URL of login page from web browser
+* Users have devices that support internet service. 
+* Users have internet connection. 
+* Users are familiar with web browsing and can interact with website.
+* Users are active
+
+**Post condition:**
+
+* Successful: Logging in to the system 
+* Unsuccessful: Show an error message and ask to try again. 
+* Exception: Stay on the same page if possible. 
+
+
+
 **Title**: Update Information 
 
 **Actor:** Admin, Faculty, Student 

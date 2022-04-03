@@ -9,6 +9,7 @@ Decisions
 * We will use HTML, CSS for the front end coding.
 * Ejs engine will be used to connect the front end.
 * Frameworks to be used are Node.js for the whole server end coding part and MongoDB to be used as the database.
+* Images and icons selected and sized for use in the UI.
  
 Actions
 =======

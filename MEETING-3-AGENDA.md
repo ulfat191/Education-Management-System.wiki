@@ -1,6 +1,6 @@
 ### Meeting Agenda 3
 
-Date/Location:** 9-April-2022 at 09:00 in online platform.
+Date/Location: 9-April-2022 at 10:00 in online platform.
 
 Information Updates/Reminders
 =============================

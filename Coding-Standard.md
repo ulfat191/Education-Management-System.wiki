@@ -3,19 +3,19 @@
 All names should be descriptive of their purpose but try to keep them short and precise.
 
 ### Variable Name:
-All variable names should be in lowerCamelCase.
+All variable names should be in camelCase.
 
 Example:\
 let studentId = '191';
 
 ### Class Name:
-All class names should follow UpperCamelCase to easily distinguish them.
+All class names should follow PascalCase to easily distinguish them.
 
 Example:\
 class ExampleOfClass {}
 
 ### Constant Name:
-For constants, we use the const keyword and and lowerCamelCase
+For constants, we use the const keyword and and camelCase
 
 Example:\
 const config = {\
@@ -23,11 +23,16 @@ const config = {\
 };
 
 ### Method Name:
-All method names should be in lowerCamelCase.
+All method names should be in camelCase.
 
 Example:\
 function doSomething() {}
 
+### Routing name:
+All router names should be in snake_case
+
+Example:\
+router.route(student_register_get)
 
 # Code Style Practices:
 

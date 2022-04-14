@@ -1,6 +1,6 @@
 Meeting Agenda 4
 
-Date/Location: 21-April-2022 at 09:00 in online platform.
+Date/Location: 15-April-2022 at 09:00 in online platform.
 
 Information Updates/Reminders
 =============================
